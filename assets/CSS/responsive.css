@@ -1,0 +1,184 @@
+@media screen and (max-width: 768px) {
+
+    /* Section de burger menu */
+    .burger {
+        display: flex;
+        flex-direction: column;
+        height: 3em;
+    }
+
+    .burger span {
+        padding-left: 2em;
+        margin-left: 1em;
+        transition: all 0.3s ease;
+        border-radius: 10px;
+    }
+
+    .burger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .burger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .burger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    .nav-links {
+        margin: 0;
+        position: fixed;
+        top: 0;
+        left: -100%;
+        background: #9f9c9c;
+        z-index: 1;
+        width: 70%;
+        flex-direction: column;
+        transition: left 0.3s ease;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .nav-links li {
+        list-style: none;
+        padding: 0.8rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .nav-links li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: white;
+        font-size: 16px;
+        font-weight: 500;
+        display: block;
+        padding: 0.5rem;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        background-color: rgba(0, 0, 0, 0.2);
+        padding-left: 1rem;
+        color: #333;
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    /* Section d'introduction */
+    .intro {
+        margin-top: 20px;
+        padding: 0 10px;
+        text-align: center;
+
+        img {
+            width: 150px;
+            height: 150px;
+        }
+
+        h1 {
+            font-size: 2em;
+        }
+
+        p {
+            font-size: 1em;
+            width: 80%;
+        }
+
+        .social a {
+            width: 100px;
+            height: 50px;
+            font-size: 0.8em;
+
+            .icons {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    }
+
+    /* Section A propos */
+    .about {
+        margin: 50px 10px;
+        text-align: center;
+
+        h2 {
+            font-size: 2em;
+        }
+
+        p {
+            background-color: whitesmoke;
+            box-shadow: 0px 10px 20px -10px;
+            font-size: 1em;
+            width: 90%;
+            margin: 20px auto;
+            cursor: pointer;
+        }
+
+        .about-image {
+            display: none;
+        }
+    }
+
+    /* Section Projets */
+    .projects {
+        margin: 0 auto;
+        padding: 10px;
+
+        h2 {
+            font-size: 2em;
+        }
+    }
+
+    /* Section Contact */
+    .contact {
+        text-align: center;
+        margin: 0 auto;
+        padding: 10px;
+
+        h2 {
+            font-size: 2em;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            margin: 20px auto;
+        }
+
+        .contact-right {
+            border-left: none;
+            padding: 0;
+        }
+
+        .contact-right h2 {
+            font-size: 1em;
+        }
+
+        .contact-right .social-icons a {
+            width: 40px;
+            height: 40px;
+            font-size: 1em;
+        }
+    }
+
+    /* footer */
+    footer {
+        height: 80px;
+        padding: 5px 0;
+    }
+
+    footer p {
+        margin-top: 20px;
+        font-size: 0.8em;
+    }
+
+}

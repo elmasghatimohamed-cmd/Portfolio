@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/CSS/style.css">
+    <link rel="stylesheet" href="assets/CSS/profile.css">
+    <link rel="stylesheet" href="assets/CSS/about.css">
+    <link rel="stylesheet" href="assets/CSS/project.css">
+    <link rel="stylesheet" href="assets/CSS/contact.css">
+    <link rel="stylesheet" href="assets/CSS/responsive.css">
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#profil">Accueil</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+        <section class="intro" id="profile">
+            <img class="profile" src="images/dev.jpg" alt="developer photo">
+            <h1>Mohamed El Masghati</h1>
+            <p>Développeur Full Stack | Designer UI/UX</p>
+            <p>Étudiant passionné par le développement web et la création d'expériences utilisateur exceptionnelles</p>
+            <div class="social">
+                <ul>
+                    <li class="option"><a href="elmasghatimohamed@gmail.com" target="_blank"><img class="icons"
+                                src="images/email.png" alt="">E-mail</a></li>
+                    <li class="option"><a href="" target="_blank"><img class="icons" src="images/linkedin.png"
+                                alt="">LinkedIn</a></li>
+                    <li class="option"><a href="https://github.com/elmasghatimohamed-cmd" target="_blank"><img
+                                class="icons" src="images/github.png" alt="">GitHub</a></li>
+                    <li class="option"><a href="" target="_blank"><img class="icons" src="images/cv.png" alt="">CV</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <h2>À Propos de Moi:</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Je suis un développeur Full Stack passionné
+                        par la création d’applications web complètes.
+                        J’aime concevoir des interfaces intuitives tout en assurant
+                        une architecture serveur robuste et efficace.
+
+                        Mon objectif est de proposer des solutions modernes,
+                        performantes et adaptées aux besoins des utilisateurs.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="images/propos.jpg" alt="About Me">
+                </div>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <h2>Sélection de mes réalisations récentes: </h2>
+            <div class="project-list">
+                <div class="left-item">
+                    <img src="images/Campus.jpg" alt="Project 1">
+                    <div class="item-info">
+                        <h3>Connect Campus</h3>
+                        <p>Un site web permettant aux utilisateurs de suivre le campus,
+                            visiter les événements, la galerie et interagir avec les staff du campus.</p>
+                        <div class="item-links">
+                            <a href="" target="_blank">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="right-item">
+                    <img src="images/2.jpg" alt="Project 2">
+                    <div class="item-info">
+                        <h3>Analyseur de texte</h3>
+                        <p>Un outil permettant d'analyser la structure d'un texte,
+                            avec plusieurs fonctionnalités.</p>
+                        <div class="item-links">
+                            <a href="" target="_blank">Voir le projet</a>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section class="contact" id="contact">
+            <main>
+                <div class="contact-left">
+                    <h2>
+                        CONTACTEZ-NOUS VIA LE FORMULAIRE CI-DESSOUS:
+                    </h2>
+                    <form action="https://formspree.io/f/mgebjvdp" method="POST">
+                        <input type="text" id="name" name="name" placeholder="Nom Complet" required>
+                        <input type="email" id="email" name="email" placeholder="E-mail" required>
+                        <textarea id="message" name="message" placeholder="Veuillez taper-vous un message:"
+                            required></textarea>
+                        <button type="submit">Envoyer</button>
+                    </form>
+                </div>
+                <div class="contact-right">
+                    <h2>
+                        CONTACTEZ-NOUS SUR LES RÉSEAUX SOCIAUX:
+                    </h2>
+                    <div class="social-icons">
+                        <a href="https://github.com/elmasghatimohamed-cmd" target="_blank"><img src="images/github.png"
+                                alt="github"></a>
+                        <a href="" target="_blank"><img src="images/linkedin.png" alt="LinkedIn"></a>
+                        <a href="elmasghatimohamed@gmail.com" target="_blank"><img src="images/email.png"
+                                alt="gmail"></a>
+                        <a href="" target="_blank"><img src="images/facebook.png" alt="facebook"></a>
+                        <a href="" target="_blank"><img src="images/instagram.png" alt="instagram"></a>
+                    </div>
+                </div>
+            </main>
+        </section>
+    </main>
+    <footer>
+        <h4>© 2025 Mohamed El masghati. Tous droits réservés.</h4>
+        <p>Fait avec ❤️ et Youdev</p>
+    </footer>
+    <script src="assets/JS/script.js"></script>
+</body>
+
+</html>

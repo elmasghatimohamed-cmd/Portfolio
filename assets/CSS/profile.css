@@ -1,0 +1,48 @@
+.profile {
+    display: block;
+    margin: 80px auto 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 3em;
+    text-align: center;
+    color: rgb(31, 28, 28);
+    margin-top: 50px;
+}
+
+p {
+    font-size: 1.2em;
+    text-align: center;
+    color: rgb(31, 28, 28);
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.social a {
+    color: rgb(31, 28, 28);
+    margin: 10px;
+    font-size: 1.2em;
+    border: 1px solid rgb(31, 28, 28);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    height: 60px;
+    width: 150px;
+}
+
+.icons {
+    width: 40px;
+    height: 40px;
+}
+
+.social a:hover {
+    box-shadow: #2C3E50 0px 10px 20px -10px;
+    transition: 0.3s;
+    transform: scale(1.1);
+}
